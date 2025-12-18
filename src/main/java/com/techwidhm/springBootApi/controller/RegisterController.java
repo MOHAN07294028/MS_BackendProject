@@ -18,7 +18,6 @@ public class RegisterController {
     @Autowired
     private RegServices regServices;
 
-    // Sign-up User Details
     @PostMapping("/register")
     public ApiResponseEntity userRegister(
             @RequestBody RegisterEntity registerEntity) {
@@ -47,7 +46,6 @@ public class RegisterController {
         return response;
     }
 
-    // Get User Data's
     @GetMapping("/getUserDetaisl")
     public List<RegisterEntity> getUserDetaisl(){
        return regServices.getUserDetails();
